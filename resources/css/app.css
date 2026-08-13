@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+:root {
+    /* Kayla-style palette: deep blue (primary), light blue, and white */
+    --brand-primary: #0b3d91;
+    --brand-primary-dark: #06206a;
+    --brand-light: #60a5fa;
+    --brand-white: #ffffff;
+}
+
+/* Simple utility classes that work alongside Tailwind utilities */
+.bg-brand { background-color: var(--brand-primary); }
+.bg-brand-light { background-color: var(--brand-light); }
+.text-brand { color: var(--brand-primary); }
+.text-brand-light { color: var(--brand-light); }
+.border-brand { border-color: var(--brand-primary); }
+.btn-brand { background-color: var(--brand-primary); color: var(--brand-white); border-color: var(--brand-primary); }
+.btn-brand-outline { background-color: transparent; color: var(--brand-primary); border: 1px solid var(--brand-primary); }
+.hover\:bg-brand-dark:hover { background-color: var(--brand-primary-dark); }
+.hover\:text-brand:hover { color: var(--brand-primary); }
